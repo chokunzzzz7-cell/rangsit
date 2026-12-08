@@ -105,15 +105,19 @@
   {
    "t": "2026-12-08T08:31:32+00:00",
    "level": "yellow"
+  },
+  {
+   "t": "2026-12-08T20:49:01+00:00",
+   "level": "yellow"
   }
  ],
- "checked_at": "2026-12-08T08:31:32+00:00",
+ "checked_at": "2026-12-08T20:49:01+00:00",
  "level": "yellow",
- "pending": null,
+ "pending": "green",
  "changed_at": "2026-11-30T08:50:18+00:00",
  "fractions": {
-  "red": 0.99,
-  "orange": 0.96,
-  "yellow": 0.02
+  "red": 0.57,
+  "orange": 0.95,
+  "yellow": 0.94
  }
 }
