@@ -1,6 +1,6 @@
 {
- "ok": false,
- "note": "Camera error: HTTP Error 404: Not Found",
+ "ok": true,
+ "note": "",
  "history": [
   {
    "t": "2026-11-21T07:50:45+00:00",
@@ -125,15 +125,19 @@
   {
    "t": "2026-12-16T07:35:17+00:00",
    "level": "green"
+  },
+  {
+   "t": "2026-12-17T22:31:37+00:00",
+   "level": "green"
   }
  ],
- "checked_at": "2026-12-17T18:40:08+00:00",
+ "checked_at": "2026-12-17T22:31:37+00:00",
  "level": "green",
  "pending": null,
  "changed_at": "2026-12-09T05:11:10+00:00",
  "fractions": {
-  "red": 1.0,
-  "orange": 0.96,
-  "yellow": 0.92
+  "red": 0.45,
+  "orange": 0.94,
+  "yellow": 0.93
  }
 }
