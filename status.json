@@ -149,14 +149,18 @@
   {
    "t": "2026-12-19T13:04:49+00:00",
    "level": "green"
+  },
+  {
+   "t": "2026-12-19T17:35:25+00:00",
+   "level": "green"
   }
  ],
- "checked_at": "2026-12-19T13:04:49+00:00",
+ "checked_at": "2026-12-19T17:35:25+00:00",
  "level": "green",
- "pending": "red",
+ "pending": null,
  "changed_at": "2026-12-09T05:11:10+00:00",
  "fractions": {
-  "red": 0.3,
+  "red": 0.4,
   "orange": 0.94,
   "yellow": 0.93
  }
